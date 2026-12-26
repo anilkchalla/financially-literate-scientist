@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Self-paced financial literacy for biomedical graduate students and early-career researchers.">
+<title>The Financially Literate Scientist</title><link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="layout">
+<aside class="sidebar">
+  <a href="#home" class="brand" aria-label="Home"><span class="brand-icon">✦</span><span>Scientist<span class="brand-sub">FINANCIAL LITERACY</span></span></a>
+  <div class="side-progress"><div class="progress-heading"><span>Your progress</span><strong id="progressText">0/6</strong></div><progress id="progress" value="0" max="6"></progress><p id="progressCaption">Start with the basics.</p></div>
+  <nav aria-label="Learning navigation" id="navigation"></nav>
+  <div class="side-bottom"><span class="local-dot"></span> Progress stays on this device.</div>
+</aside>
+<main id="main" tabindex="-1">
+<header class="topbar"><button class="menu-button" id="menuButton" aria-expanded="false" aria-label="Show navigation">☰</button><span id="crumb">Learning path</span><a class="text-link" href="#resources">Free resources ↗</a></header>
+<div class="page-content" id="page"></div>
+<footer class="footer"><div>Educational practice, not individualized financial advice. Investments can lose value.</div><div>Built for researchers · <button class="link-button" id="resetBtn">Reset progress</button></div></footer>
+</main>
+</div>
+<article id="printDocument" class="print-document" aria-hidden="true"></article>
+<dialog id="resetDialog"><h2>Reset your learning progress?</h2><p>This removes saved quiz completions and SOP checkmarks from this browser. It does not change anything outside this app.</p><div class="actions"><button class="secondary" id="cancelReset">Cancel</button><button class="primary" id="confirmReset">Reset progress</button></div></dialog>
+<noscript>Please enable JavaScript to use the exercises and navigate the course.</noscript>
+</body></html>
